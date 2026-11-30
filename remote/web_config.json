@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -127,7 +127,7 @@
     }
   },
   "admin": {
-    "appUrl": "https://azantime.azantimesrilanka.workers.dev/"
+    "appUrl": "https://azantimesrilanka.com.lk/"
   },
   "popups": {
     "announceSeconds": 10,
@@ -139,7 +139,7 @@
     }
   },
   "analytics": {
-    "cfToken": "9e135fdab27d4fd781bef162b3cdb286"
+    "cfToken": "d8245de818c4a131103b5f35e4b226aa"
   },
   "announcements": [
     {
@@ -233,5 +233,31 @@
       "strength": 70,
       "color": ""
     }
+  },
+  "fx": {
+    "ringPulse": true,
+    "ringPulseMin": 5,
+    "nameFade": true,
+    "rollNumbers": true,
+    "listStagger": true,
+    "cardRise": true,
+    "tabPill": true,
+    "secFade": true,
+    "daySlide": true,
+    "popIn": true,
+    "shareSpin": true,
+    "langDrop": true,
+    "press": true,
+    "nowRipple": true,
+    "rowFlash": true,
+    "logoFx": true,
+    "colonBlink": true,
+    "ampmFlip": true,
+    "monthToday": true,
+    "introRoll": true,
+    "hijriSlide": true,
+    "tabFade": true,
+    "cardLift": true,
+    "gpsPulse": true
   }
 }
