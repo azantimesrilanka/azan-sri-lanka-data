@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -33,7 +33,7 @@
     }
   },
   "animation": {
-    "enabled": false,
+    "enabled": true,
     "onlyDuringRamadan": false,
     "startDate": "",
     "endDate": "",
@@ -94,7 +94,47 @@
       "size": 0.6,
       "speed": 0.6,
       "transparency": 25,
+      "enabled": false
+    },
+    "orbitingStars": {
+      "count": 18,
+      "color": "#FFE7A6",
+      "size": 0.7,
+      "speed": 0.6,
+      "transparency": 25,
+      "enabled": false
+    },
+    "starTrails": {
+      "count": 60,
+      "color": "#DDE8FF",
+      "size": 1,
+      "speed": 0.4,
+      "transparency": 55,
+      "enabled": false
+    },
+    "glitter": {
+      "count": 26,
+      "color": "#FFF1C2",
+      "size": 0.6,
+      "speed": 1,
+      "transparency": 15,
       "enabled": true
+    },
+    "sparklers": {
+      "count": 2,
+      "color": "#FFD27A",
+      "size": 1,
+      "speed": 1,
+      "transparency": 10,
+      "enabled": false
+    },
+    "risingCrescents": {
+      "count": 6,
+      "color": "#F5D98A",
+      "size": 0.8,
+      "speed": 1,
+      "transparency": 30,
+      "enabled": false
     }
   },
   "display": {
