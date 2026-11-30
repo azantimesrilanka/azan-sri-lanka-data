@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -33,7 +33,7 @@
     }
   },
   "animation": {
-    "enabled": true,
+    "enabled": false,
     "onlyDuringRamadan": false,
     "startDate": "",
     "endDate": "",
