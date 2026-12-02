@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 1,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -75,6 +75,7 @@
   ],
   "popups": {
     "announceSeconds": 10,
+    "annMode": "day",
     "ramadan": {
       "enabled": true,
       "mode": "day",
@@ -83,7 +84,8 @@
     },
     "coming": {
       "enabled": true,
-      "seconds": 10
+      "seconds": 10,
+      "mode": "day"
     }
   },
   "analytics": {
@@ -193,8 +195,8 @@
     "units": {
       "d": true,
       "h": true,
-      "m": false,
-      "s": false
+      "m": true,
+      "s": true
     },
     "size": 10,
     "msg": {
