@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -128,7 +128,7 @@
     }
   },
   "admin": {
-    "appUrl": "https://azantimesrilanka.com.lk/"
+    "appUrl": "https://azantime.azantimesrilanka.workers.dev/"
   },
   "animationRamadan": {
     "enabled": false,
@@ -163,5 +163,16 @@
       "color": "#F5D98A"
     }
   },
-  "cardFxRamadan": {}
+  "cardFxRamadan": {},
+  "ramCount": {
+    "enabled": true,
+    "date": "2027-02-08",
+    "from": "2026-12",
+    "units": {
+      "d": true,
+      "h": true,
+      "m": true,
+      "s": true
+    }
+  }
 }
