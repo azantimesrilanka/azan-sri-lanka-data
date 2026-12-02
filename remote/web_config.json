@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -171,8 +171,8 @@
     "units": {
       "d": true,
       "h": true,
-      "m": true,
-      "s": true
+      "m": false,
+      "s": false
     }
   }
 }
