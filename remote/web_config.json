@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -54,7 +54,25 @@
     "configMinutes": 10
   },
   "schedules": [],
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "nmgdzpr",
+      "enabled": true,
+      "icon": "📢",
+      "title": {
+        "en": "",
+        "si": "",
+        "ta": ""
+      },
+      "message": {
+        "en": "",
+        "si": "",
+        "ta": ""
+      },
+      "start": "2026-12-02",
+      "end": ""
+    }
+  ],
   "popups": {
     "announceSeconds": 10,
     "ramadan": {
@@ -62,6 +80,10 @@
       "mode": "day",
       "seconds": 10,
       "fromShaban": true
+    },
+    "coming": {
+      "enabled": true,
+      "seconds": 10
     }
   },
   "analytics": {
@@ -128,7 +150,7 @@
     }
   },
   "admin": {
-    "appUrl": "https://azantime.azantimesrilanka.workers.dev/"
+    "appUrl": "https://www.azantimesrilanka.com.lk/"
   },
   "animationRamadan": {
     "enabled": false,
@@ -167,12 +189,28 @@
   "ramCount": {
     "enabled": true,
     "date": "2027-02-08",
-    "from": "2026-12",
+    "from": "2026-12-01",
     "units": {
       "d": true,
       "h": true,
       "m": false,
       "s": false
-    }
+    },
+    "size": 10,
+    "msg": {
+      "enabled": true,
+      "days": 30,
+      "l1": {
+        "en": "Ramadan",
+        "si": "රමළාන්",
+        "ta": "ரமழான்"
+      },
+      "l2": {
+        "en": "Mubarak",
+        "si": "මුබාරක්",
+        "ta": "முபாரக்"
+      }
+    },
+    "custom": []
   }
 }
