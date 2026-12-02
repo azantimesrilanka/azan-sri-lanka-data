@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -39,6 +39,8 @@
     "hijriAtMaghrib": false,
     "dayChange": "isha",
     "dayChangeMinutes": 30,
+    "saharBefore": 15,
+    "sahoorCsvOn": false,
     "nowMinutes": {
       "suhoor": 5,
       "fajr": 5,
@@ -191,6 +193,8 @@
   "ramCount": {
     "enabled": true,
     "date": "2027-02-08",
+    "time": "18:15",
+    "timeAuto": true,
     "from": "2026-12-01",
     "units": {
       "d": true,
@@ -198,7 +202,7 @@
       "m": true,
       "s": true
     },
-    "size": 10,
+    "msgSize": 20,
     "msg": {
       "enabled": true,
       "days": 30,
@@ -213,6 +217,7 @@
         "ta": "முபாரக்"
       }
     },
-    "custom": []
+    "custom": [],
+    "size": 10
   }
 }
