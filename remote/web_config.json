@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -62,17 +62,22 @@
       "enabled": true,
       "icon": "📢",
       "title": {
-        "en": "",
-        "si": "",
-        "ta": ""
+        "en": "Assalamu Aleikum",
+        "si": "අස්සලාමු අලෙයිකුම්",
+        "ta": "அஸ்ஸலாமு அலைக்கும்"
       },
       "message": {
-        "en": "",
-        "si": "",
-        "ta": ""
+        "en": "Welcome to Azan Page",
+        "si": "අසාzන් පිටුවට සාදරයෙන් පිළිගනිමු",
+        "ta": "அசான் பக்கத்திற்கு வரவேற்கிறோம்"
       },
       "start": "2026-12-02",
-      "end": ""
+      "end": "",
+      "kicker": {
+        "en": "Greeting",
+        "si": "සුබ පැතුම්",
+        "ta": "வாழ்த்து"
+      }
     }
   ],
   "popups": {
