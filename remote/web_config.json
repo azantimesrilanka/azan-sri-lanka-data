@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -516,6 +516,7 @@
   },
   "nextThen": {
     "enabled": true,
+    "iconAnim": true,
     "nextSec": 5,
     "thenSec": 5,
     "trans": "none",
