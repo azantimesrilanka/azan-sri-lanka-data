@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -207,7 +207,7 @@
     "gpsPulse": true
   },
   "animation": {
-    "enabled": true,
+    "enabled": false,
     "onlyDuringRamadan": false,
     "startDate": "",
     "endDate": "",
@@ -441,19 +441,19 @@
     ]
   },
   "footerBar": {
-    "show": "dev",
+    "show": "both",
     "mode": "rotate",
     "langSeconds": 5,
-    "anim": "none",
+    "anim": "flip",
     "loop": "none",
     "speed": 1,
     "align": "left",
-    "style": "news",
+    "style": "plain",
     "shine": true,
     "tag": {
-      "show": true,
+      "show": false,
       "live": true,
-      "liveColor": "",
+      "liveColor": "#10da32",
       "icon": "📢",
       "text": {
         "en": "News",
@@ -523,5 +523,18 @@
     "transMs": 700,
     "anim": "up",
     "speed": 1
+  },
+  "share": {
+    "designerLabel": {
+      "en": "Designer",
+      "si": "නිර්මාණකරු",
+      "ta": "வடிவமைப்பாளர்"
+    },
+    "designerName": {
+      "en": "Tuan Hijaz",
+      "si": "තුවාන් හිජාස්",
+      "ta": "துவான் ஹிஜாஸ்"
+    },
+    "footer": "www.azantimesrilanka.com.lk"
   }
 }
