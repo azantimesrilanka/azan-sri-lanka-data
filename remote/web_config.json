@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -332,5 +332,108 @@
     },
     "custom": [],
     "size": 10
+  },
+  "signBoard": {
+    "enabled": true,
+    "showWhen": "alternate",
+    "mode": "rotate",
+    "langSeconds": 5,
+    "anim": "fade",
+    "loop": "none",
+    "speed": 1,
+    "dots": true,
+    "tapNext": true,
+    "align": "center",
+    "alt": {
+      "cdSec": 10,
+      "boardSec": 0,
+      "trans": "flipY",
+      "transMs": 700
+    },
+    "bg": {
+      "mode": "theme",
+      "c1": "#0d2b22",
+      "c2": "#14463a",
+      "angle": 135,
+      "opacity": 100
+    },
+    "edge": {
+      "key": "borderSpin",
+      "color": "",
+      "speed": 1,
+      "strength": 85
+    },
+    "items": [
+      {
+        "id": "sb1",
+        "enabled": false,
+        "start": "",
+        "end": "",
+        "icon": {
+          "text": "",
+          "pos": "left",
+          "size": 28,
+          "color": "",
+          "anim": "none"
+        },
+        "lines": [
+          {
+            "font": "",
+            "size": 17,
+            "color": "",
+            "bold": true,
+            "italic": false,
+            "text": {
+              "en": "Azan Time",
+              "si": "අසාන් වේලාවන්",
+              "ta": "அதான் நேரம்"
+            }
+          },
+          {
+            "font": "",
+            "size": 13,
+            "color": "",
+            "bold": false,
+            "italic": false,
+            "text": {
+              "en": "Sri Lanka",
+              "si": "ශ්‍රී ලංකාව",
+              "ta": "இலங்கை"
+            }
+          }
+        ],
+        "anim": "",
+        "loop": ""
+      },
+      {
+        "id": "129gqmw",
+        "enabled": true,
+        "start": "2026-12-04",
+        "end": "2026-12-04",
+        "anim": "",
+        "loop": "",
+        "icon": {
+          "text": "",
+          "pos": "left",
+          "size": 28,
+          "color": "",
+          "anim": "none"
+        },
+        "lines": [
+          {
+            "text": {
+              "en": "Jumma Mubarak",
+              "si": "ජුම්මා මුබාරක්",
+              "ta": "ஜும்மா முபாரக்"
+            },
+            "font": "",
+            "size": 17,
+            "color": "",
+            "bold": true,
+            "italic": false
+          }
+        ]
+      }
+    ]
   }
 }
