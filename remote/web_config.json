@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -59,7 +59,7 @@
   "announcements": [
     {
       "id": "nmgdzpr",
-      "enabled": false,
+      "enabled": true,
       "icon": "📢",
       "title": {
         "en": "Assalamu Aleikum",
@@ -84,17 +84,17 @@
       "enabled": true,
       "icon": "📢",
       "title": {
-        "en": "Jumma Mubarak",
-        "si": "ජුම්මා මුබාරක්",
-        "ta": "ஜும்மா முபாரக்"
+        "en": "Jumma Day",
+        "si": "ජුම්ආ දිනය",
+        "ta": "ஜும்மா தினம்"
       },
       "message": {
         "en": "Jumma Kareem",
-        "si": "ජුම්මා කරීම්",
+        "si": "ජුම්ආ කරීම්",
         "ta": "ஜும்மா கரீம்"
       },
-      "start": "2026-12-04",
-      "end": ""
+      "start": "2026-12-11",
+      "end": "2026-12-11"
     }
   ],
   "popups": {
@@ -334,7 +334,7 @@
     "size": 10
   },
   "signBoard": {
-    "enabled": true,
+    "enabled": false,
     "showWhen": "alternate",
     "mode": "rotate",
     "langSeconds": 5,
@@ -403,7 +403,9 @@
           }
         ],
         "anim": "",
-        "loop": ""
+        "loop": "",
+        "startT": "",
+        "endT": ""
       },
       {
         "id": "129gqmw",
@@ -421,19 +423,104 @@
         },
         "lines": [
           {
-            "text": {
-              "en": "Jumma Mubarak",
-              "si": "ජුම්මා මුබාරක්",
-              "ta": "ஜும்மா முபாரக்"
-            },
             "font": "",
             "size": 17,
             "color": "",
             "bold": true,
-            "italic": false
+            "italic": false,
+            "text": {
+              "en": "Jumma Mubarak",
+              "si": "ජුම්මා මුබාරක්",
+              "ta": "ஜும்மா முபாரக்"
+            }
+          }
+        ],
+        "startT": "",
+        "endT": ""
+      }
+    ]
+  },
+  "footerBar": {
+    "show": "dev",
+    "mode": "rotate",
+    "langSeconds": 5,
+    "anim": "none",
+    "loop": "none",
+    "speed": 1,
+    "align": "left",
+    "style": "news",
+    "shine": true,
+    "tag": {
+      "show": true,
+      "live": true,
+      "liveColor": "",
+      "icon": "📢",
+      "text": {
+        "en": "News",
+        "si": "පුවත්",
+        "ta": "செய்தி"
+      }
+    },
+    "bg": {
+      "mode": "theme",
+      "c1": "#0d2b22",
+      "c2": "#14463a",
+      "angle": 90,
+      "opacity": 100
+    },
+    "edge": {
+      "key": "",
+      "color": "",
+      "speed": 1,
+      "strength": 85
+    },
+    "alt": {
+      "devSec": 10,
+      "msgSec": 0,
+      "trans": "slideU",
+      "transMs": 700
+    },
+    "items": [
+      {
+        "id": "fb1",
+        "enabled": true,
+        "start": "",
+        "startT": "",
+        "end": "",
+        "endT": "",
+        "anim": "",
+        "loop": "",
+        "icon": {
+          "text": "",
+          "pos": "left",
+          "size": 20,
+          "color": "",
+          "anim": "none"
+        },
+        "lines": [
+          {
+            "font": "",
+            "size": 15,
+            "color": "",
+            "bold": true,
+            "italic": false,
+            "text": {
+              "en": "Welcome to Azan Time - Sri Lanka",
+              "si": "Azan Time - Sri Lanka වෙත සාදරයෙන් පිළිගනිමු",
+              "ta": "Azan Time - Sri Lanka க்கு வரவேற்கிறோம்"
+            }
           }
         ]
       }
     ]
+  },
+  "nextThen": {
+    "enabled": true,
+    "nextSec": 5,
+    "thenSec": 5,
+    "trans": "none",
+    "transMs": 700,
+    "anim": "up",
+    "speed": 1
   }
 }
