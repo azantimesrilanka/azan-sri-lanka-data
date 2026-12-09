@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -75,7 +75,7 @@
       "end": "",
       "kicker": {
         "en": "Greeting",
-        "si": "සුබ පැතුම්",
+        "si": "සුබාශිංසනය",
         "ta": "வாழ்த்து"
       }
     },
