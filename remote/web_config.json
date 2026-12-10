@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -78,6 +78,23 @@
         "si": "සුබාශිංසනය",
         "ta": "வாழ்த்து"
       }
+    },
+    {
+      "id": "hlghl1y",
+      "enabled": true,
+      "icon": "🌙",
+      "title": {
+        "en": "Hilaal Sighted. ",
+        "si": "නව සඳ දිස්විනි.",
+        "ta": "தலைப்பிறை தென்பட்டது."
+      },
+      "message": {
+        "en": "Hilaal Sighted. It is 01st of Rajab at Tomorrow",
+        "si": "නව සඳ දිස්විනි. හෙට දින රජබ් 01 වන දිනයි",
+        "ta": "தலைப்பிறை தென்பட்டது. நாளை ரஜப் மாதம் முதலாம் நாளாகும்."
+      },
+      "start": "2026-12-10",
+      "end": "2026-12-11"
     },
     {
       "id": "eh7y2xa",
