@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -351,7 +351,7 @@
     "size": 10
   },
   "signBoard": {
-    "enabled": false,
+    "enabled": true,
     "showWhen": "alternate",
     "mode": "rotate",
     "langSeconds": 5,
@@ -426,9 +426,9 @@
       },
       {
         "id": "129gqmw",
-        "enabled": true,
-        "start": "2026-12-04",
-        "end": "2026-12-04",
+        "enabled": false,
+        "start": "2026-12-11",
+        "end": "2026-12-11",
         "anim": "",
         "loop": "",
         "icon": {
@@ -454,6 +454,37 @@
         ],
         "startT": "",
         "endT": ""
+      },
+      {
+        "id": "a96dfvf",
+        "enabled": true,
+        "start": "2026-12-10",
+        "startT": "",
+        "end": "2026-12-11",
+        "endT": "17:30",
+        "anim": "",
+        "loop": "",
+        "icon": {
+          "text": "🌙",
+          "pos": "left",
+          "size": 28,
+          "color": "",
+          "anim": "none"
+        },
+        "lines": [
+          {
+            "text": {
+              "en": "Hillal Sighted",
+              "si": "නව සඳ දිස්විනි",
+              "ta": "தலைப்பிறை தென்பட்டது."
+            },
+            "font": "",
+            "size": 17,
+            "color": "",
+            "bold": true,
+            "italic": false
+          }
+        ]
       }
     ]
   },
