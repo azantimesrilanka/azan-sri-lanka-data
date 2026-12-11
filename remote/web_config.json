@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -81,7 +81,7 @@
     },
     {
       "id": "hlghl1y",
-      "enabled": true,
+      "enabled": false,
       "icon": "🌙",
       "title": {
         "en": "Hilaal Sighted. ",
@@ -351,7 +351,7 @@
     "size": 10
   },
   "signBoard": {
-    "enabled": true,
+    "enabled": false,
     "showWhen": "alternate",
     "mode": "rotate",
     "langSeconds": 5,
@@ -473,16 +473,16 @@
         },
         "lines": [
           {
-            "text": {
-              "en": "Hillal Sighted",
-              "si": "නව සඳ දිස්විනි",
-              "ta": "தலைப்பிறை தென்பட்டது."
-            },
             "font": "",
             "size": 17,
             "color": "",
             "bold": true,
-            "italic": false
+            "italic": false,
+            "text": {
+              "en": "Hillal Sighted",
+              "si": "නව සඳ දිස්විනි",
+              "ta": "தலைப்பிறை தென்பட்டது."
+            }
           }
         ]
       }
