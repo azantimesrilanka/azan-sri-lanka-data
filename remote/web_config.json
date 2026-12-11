@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -80,6 +80,23 @@
       }
     },
     {
+      "id": "eh7y2xa",
+      "enabled": true,
+      "icon": "📢",
+      "title": {
+        "en": "Jumma Day",
+        "si": "ජුම්ආ දිනය",
+        "ta": "ஜும்மா தினம்"
+      },
+      "message": {
+        "en": "Jumma Kareem",
+        "si": "ජුම්ආ කරීම්",
+        "ta": "ஜும்மா கரீம்"
+      },
+      "start": "2026-12-18",
+      "end": "2026-12-18"
+    },
+    {
       "id": "hlghl1y",
       "enabled": false,
       "icon": "🌙",
@@ -94,23 +111,6 @@
         "ta": "தலைப்பிறை தென்பட்டது. நாளை ரஜப் மாதம் முதலாம் நாளாகும்."
       },
       "start": "2026-12-10",
-      "end": "2026-12-11"
-    },
-    {
-      "id": "eh7y2xa",
-      "enabled": true,
-      "icon": "📢",
-      "title": {
-        "en": "Jumma Day",
-        "si": "ජුම්ආ දිනය",
-        "ta": "ஜும்மா தினம்"
-      },
-      "message": {
-        "en": "Jumma Kareem",
-        "si": "ජුම්ආ කරීම්",
-        "ta": "ஜும்மா கரீம்"
-      },
-      "start": "2026-12-11",
       "end": "2026-12-11"
     }
   ],
