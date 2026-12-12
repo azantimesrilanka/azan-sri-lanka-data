@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -36,7 +36,7 @@
     "timeFormat": "12",
     "leadingZero": true,
     "nextIncludesSunrise": true,
-    "hijriAtMaghrib": false,
+    "hijriAtMaghrib": true,
     "dayChange": "isha",
     "dayChangeMinutes": 30,
     "saharBefore": 15,
