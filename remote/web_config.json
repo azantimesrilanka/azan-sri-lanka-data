@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "theme": {
     "ramadanTheme": true,
     "cardOpacity": 4.5,
@@ -950,7 +950,7 @@
     "size": 10
   },
   "signBoard": {
-    "enabled": false,
+    "enabled": true,
     "showWhen": "alternate",
     "mode": "rotate",
     "langSeconds": 5,
@@ -1025,9 +1025,9 @@
       },
       {
         "id": "129gqmw",
-        "enabled": false,
-        "start": "2026-12-11",
-        "end": "2026-12-11",
+        "enabled": true,
+        "start": "2026-12-18",
+        "end": "2026-12-18",
         "anim": "",
         "loop": "",
         "icon": {
@@ -1046,7 +1046,7 @@
             "italic": false,
             "text": {
               "en": "Jumma Mubarak",
-              "si": "ජුම්මා මුබාරක්",
+              "si": "ජුම්ආ මුබාරක්",
               "ta": "ஜும்மா முபாரக்"
             }
           }
@@ -1056,7 +1056,7 @@
       },
       {
         "id": "a96dfvf",
-        "enabled": true,
+        "enabled": false,
         "start": "2026-12-10",
         "startT": "",
         "end": "2026-12-11",
